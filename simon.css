@@ -1,0 +1,48 @@
+body
+{
+    text-align:center;
+}
+.blue
+{
+    background-color:blue;
+}
+.red
+{
+    background-color:red;
+}
+.yellow
+{
+    background-color:yellow;
+}
+.green
+{
+    background-color:green;
+}
+
+
+
+.box
+{
+    border:10px solid black;
+    height:150px;
+    width:150px;
+    border-radius:20%;
+    margin: 3px;
+}
+
+.boxes
+{
+    display:flex;
+    justify-content:center;
+}
+
+
+.flash
+{
+    background-color: orange;
+}
+
+.flash2
+{
+    background-color:darkmagenta;
+}
